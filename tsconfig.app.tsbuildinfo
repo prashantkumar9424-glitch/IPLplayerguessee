@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/config.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/fireworkscanvas.tsx","./src/components/openingsequence.tsx","./src/lib/engine.ts","./src/lib/firebase.ts","./src/lib/firestorepersistence.ts","./src/lib/gemini.ts","./src/lib/questions.ts","./src/lib/rankingmodel.ts","./src/lib/storage.ts"],"version":"5.9.3"}

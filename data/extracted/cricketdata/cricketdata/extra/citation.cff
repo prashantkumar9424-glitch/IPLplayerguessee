@@ -1,0 +1,44 @@
+# --------------------------------------------
+# CITATION file created with {cffr} R package
+# See also: https://docs.ropensci.org/cffr/
+# --------------------------------------------
+ 
+cff-version: 1.2.0
+message: 'To cite package "cricketdata" in publications use:'
+type: software
+license: GPL-3.0-only
+title: 'cricketdata: International Cricket Data'
+version: 0.3.0.9000
+doi: 10.32614/CRAN.package.cricketdata
+abstract: Data on international and other major cricket matches from ESPNCricinfo
+  <https://www.espncricinfo.com> and Cricsheet <https://cricsheet.org>. This package
+  provides some functions to download the data into tibbles ready for analysis.
+authors:
+- family-names: Hyndman
+  given-names: Rob
+  email: Rob.Hyndman@monash.edu
+- family-names: Gray
+  given-names: Charles
+  email: C.Gray@latrobe.edu.au
+- family-names: Gupta
+  given-names: Sayani
+  email: Sayani.Gupta@monash.edu
+- family-names: Hyndman
+  given-names: Timothy
+  email: Timothy.Hyndman@gmail.com
+- family-names: Rafique
+  given-names: Hassan
+  email: dazzalytics@protonmail.com
+- family-names: Tran
+  given-names: Jacquie
+  email: jac@jacquietran.com
+repository: https://robjhyndman.r-universe.dev
+repository-code: https://github.com/robjhyndman/cricketdata
+commit: c87fb8cfcd4b1a39f5f5d53e0f549014debff082
+url: https://pkg.robjhyndman.com/cricketdata/
+date-released: '2025-07-21'
+contact:
+- family-names: Hyndman
+  given-names: Rob
+  email: Rob.Hyndman@monash.edu
+

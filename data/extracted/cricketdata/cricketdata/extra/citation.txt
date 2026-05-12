@@ -1,0 +1,15 @@
+To cite package ‘cricketdata’ in publications use:
+
+  Hyndman R, Gray C, Gupta S, Hyndman T, Rafique H, Tran J (2025).
+  _cricketdata: International Cricket Data_. R package version
+  0.3.0.9000, <https://github.com/robjhyndman/cricketdata>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {cricketdata: International Cricket Data},
+    author = {Rob Hyndman and Charles Gray and Sayani Gupta and Timothy Hyndman and Hassan Rafique and Jacquie Tran},
+    year = {2025},
+    note = {R package version 0.3.0.9000},
+    url = {https://github.com/robjhyndman/cricketdata},
+  }

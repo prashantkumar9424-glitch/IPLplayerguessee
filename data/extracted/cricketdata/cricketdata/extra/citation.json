@@ -1,0 +1,52 @@
+[
+  {
+    "title": "cricketdata: International Cricket Data",
+    "author": [
+      {
+        "given": "Rob",
+        "family": "Hyndman",
+        "role": ["aut", "cre"],
+        "email": "Rob.Hyndman@monash.edu",
+        "comment": {}
+      },
+      {
+        "given": "Charles",
+        "family": "Gray",
+        "role": "aut",
+        "email": "C.Gray@latrobe.edu.au",
+        "comment": {}
+      },
+      {
+        "given": "Sayani",
+        "family": "Gupta",
+        "role": "aut",
+        "email": "Sayani.Gupta@monash.edu",
+        "comment": {}
+      },
+      {
+        "given": "Timothy",
+        "family": "Hyndman",
+        "role": "aut",
+        "email": "Timothy.Hyndman@gmail.com",
+        "comment": {}
+      },
+      {
+        "given": "Hassan",
+        "family": "Rafique",
+        "role": "aut",
+        "email": "dazzalytics@protonmail.com",
+        "comment": {}
+      },
+      {
+        "given": "Jacquie",
+        "family": "Tran",
+        "role": "aut",
+        "email": "jac@jacquietran.com",
+        "comment": {}
+      }
+    ],
+    "year": "2025",
+    "note": "R package version 0.3.0.9000",
+    "url": "https://github.com/robjhyndman/cricketdata"
+  }
+]
